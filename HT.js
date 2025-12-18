@@ -4,7 +4,7 @@ const dayLabels = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 
 // Initialize habits with defaults if empty
 let habits = JSON.parse(localStorage.getItem('habits')) || [
-    "Overnight mag ml", 
+    "ml", 
     "Inom 20 gallons per day", 
     "Matulog", 
     "Mag-Relapse", 
